@@ -11,4 +11,4 @@ processos reais — em 9 aulas, sem código.
 - `capa/capa.png` — capa oficial 1280×720.
 - `doc/` — material-fonte do curso.
 
-Publicado em GitHub Pages: https://linnoff88-dev.github.io/arckhe-copilot-agentic/
+Publicado em GitHub Pages: https://linnoff88-dev.github.io/arckhe-copilot-agentic/guia/
